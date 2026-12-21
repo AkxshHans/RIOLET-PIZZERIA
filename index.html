@@ -209,6 +209,11 @@ input,select{font:inherit;font-size:18px;text-transform:none;min-height:48px;bor
 .ft{--bg:var(--green);--ink:var(--cream);--hl:var(--cream);--mut:rgba(244,232,208,.62);--line:rgba(244,232,208,.2);background:var(--green);color:var(--cream);padding:30px var(--m) 28px;overflow:hidden}.flogo{width:64px;height:64px;border-radius:10px;object-fit:cover}
 .big{font-size:clamp(120px,32vw,640px);line-height:.8;letter-spacing:-.06em;display:flex;justify-content:center;overflow:hidden;padding-bottom:.08em}.big span{display:block}
 .js .big span{transform:translateY(105%);transition:transform 1.3s var(--ease)}.big.in span{transform:none}
+.vq{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:inherit;opacity:.88;transition:opacity .4s}
+.vq:hover{opacity:1}
+.vq img{width:30px;height:30px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(244,232,208,.35)}
+.vq span{font-size:var(--ui);text-transform:uppercase;letter-spacing:.01em}
+.vq b{font-weight:400;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
 .fr{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:var(--ui);text-transform:uppercase}.fr nav{display:flex;gap:22px;flex-wrap:wrap}.fr a{text-decoration:none}.fr a:hover{text-decoration:underline}
 
 /* popup */
@@ -406,6 +411,10 @@ input,select{font:inherit;font-size:18px;text-transform:none;min-height:48px;bor
 <footer class="ft">
   <div class="big" id="big" aria-label="riolet"><span>r</span><span>i</span><span>o</span><span>l</span><span>e</span><span>t</span></div>
   <div class="fr"><img class="flogo" src="logo-mark.jpg" alt="Riolet pizzeria bar logo"><span>Pizzeria bar</span><nav><a href="#story">Story</a><a href="#ulm">Ulm</a><a href="#menu">Menu</a><a href="#bar">Bar</a><a href="#visit">Visit</a></nav><span>&copy; 2026 Riolet</span></div>
+  <a class="vq" href="https://www.instagram.com/buildwithakashhans/" target="_blank" rel="noopener noreferrer" aria-label="Crafted by Vainqueur Agency — open their Instagram profile">
+    <img src="vq-seal.jpg" alt="" width="40" height="40">
+    <span>Crafted by <b>Vainqueur Agency</b></span>
+  </a>
 </footer>
 
 <aside class="pop" id="pop" aria-label="Reservation">
